@@ -20,7 +20,7 @@ export default function App(){
  const [pay,setPay]=useState({date:new Date().toISOString().slice(0,10),amount:'',method:'Bank',reference:'',remarks:''});
  const [priceEdit,setPriceEdit]=useState({});
  const save=next=>{setDb(next);localStorage.setItem('textmart-demo',JSON.stringify(next))};
- const isSupplier=role==='Supplier Management',isAccounts=role==='Our Accounts / Head Office',isHO=role==='Textmart Head Office',isBranch=role==='Branch';
+ const isSupplier=role==='Supplier Management',isAccounts=role==='Head Office',isHO=role==='Textmart Head Office',isBranch=role==='Branch';
  const visibleOrders=db.orders.filter(o=>!isBranch||o.branch===branch);
  const totalInvoiced=db.deliveries.reduce((s,d)=>s+d.total,0),totalPaid=db.payments.reduce((s,p)=>s+p.amount,0),balance=totalInvoiced-totalPaid;
  const branchTotals=branches.map(b=>({branch:b,total:db.deliveries.filter(d=>d.branch===b).reduce((s,d)=>s+d.total,0)}));
@@ -32,7 +32,7 @@ export default function App(){
  const titles={Overview:'Overview','New Requisition':'Create a requisition','My Requisitions':'My requisitions',Requisitions:'Requisitions',Deliveries:'Deliveries','Product Catalogue':'Product catalogue','Financial Overview':'Financial overview','Payments Received':'Record payment received','Payment History':'Payment history','Branch Summary':'Branch summary',Reports:'Reports'};
  return <div className="app">
   <aside className={`sidebar ${mobile?'show':''}`}><div className="brand text-brand"><div className="brandmark">{(isSupplier||isAccounts)?"S":"T"}</div><div><b>{(isSupplier||isAccounts)?"STA BAKERY":"TEXTMART"}</b><small>Orders & Deliveries</small></div><button className="mobile-close" onClick={()=>setMobile(false)}><X/></button></div>
-   <div className="workspace-label">WORKSPACE</div><div className="role-switch"><ShieldCheck size={16}/><select value={role} onChange={e=>{setRole(e.target.value);setPage('Overview')}}><option>Supplier Management</option><option>Our Accounts / Head Office</option><option>Textmart Head Office</option><option>Branch</option></select><ChevronDown size={14}/></div>
+   <div className="workspace-label">WORKSPACE</div><div className="role-switch"><ShieldCheck size={16}/><select value={role} onChange={e=>{setRole(e.target.value);setPage('Overview')}}><option>Supplier Management</option><option>Head Office</option><option>Sta Bakery</option><option>Textmart Head Office</option><option>Branch</option></select><ChevronDown size={14}/></div>
    {isBranch&&<div className="branch-select"><label>BRANCH ACCOUNT</label><select value={branch} onChange={e=>setBranch(e.target.value)}>{branches.map(b=><option key={b}>{b}</option>)}</select></div>}
    <div className="workspace-label">MENU</div><nav>{nav.map(([n,I])=><button key={n} className={page===n?'active':''} onClick={()=>{setPage(n);setMobile(false)}}><I size={18}/>{n}{n==='Requisitions'&&db.orders.length>0&&<span className="nav-count">{db.orders.length}</span>}</button>)}</nav>
    <div className="sidebar-bottom"><div className="secure"><ShieldCheck size={16}/><span>Role-based access<br/><small>Demo workspace</small></span></div><button className="reset" onClick={()=>{if(confirm('Clear all demo data on this browser?')){save(initial);setCart([])}}}>Reset demo data</button></div>
