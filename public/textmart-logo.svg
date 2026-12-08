@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 100" role="img" aria-label="Textmart">
-<g font-family="Arial,Helvetica,sans-serif" font-weight="900">
-<text x="4" y="76" font-size="78" letter-spacing="-5" fill="#ed174c">TE</text>
-</g>
-<g fill="none" stroke-linecap="square" stroke-linejoin="miter">
-<path d="M132 13 L179 86" stroke="#ed174c" stroke-width="17"/>
-<path d="M181 13 L135 86" stroke="#1474bd" stroke-width="17"/>
-<path d="M132 13 L179 86" stroke="#ff315d" stroke-width="5"/>
-<path d="M181 13 L135 86" stroke="#2995e6" stroke-width="5"/>
-</g>
-<text x="204" y="76" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="900" letter-spacing="-4" fill="#1474bd">mart</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 845 280"><image width="845" height="280" preserveAspectRatio="xMidYMid meet" href="data:image/jpeg;base64,BASE64_DATA"/></svg>
