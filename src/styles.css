@@ -22,3 +22,41 @@
 .text-brand .brandmark{display:grid;place-items:center;flex:0 0 42px;width:42px;height:42px;border-radius:12px;background:#e51b45;color:#fff;font-size:21px;font-weight:900}
 .text-brand b{display:block;color:#fff;letter-spacing:1.5px;font-size:17px}
 .text-brand small{display:block;color:#b7c6d8;font-size:12px;margin-top:3px}
+
+/* Textmart visual refresh: light, clean operations workspace */
+:root{color:#202938;background:#f5f7fb}
+body{background:#f5f7fb}
+.sidebar{background:#fff;color:#202938;border-right:1px solid #e7eaf0;box-shadow:3px 0 18px rgba(22,34,55,.035)}
+.brand{border-bottom:1px solid #edf0f4;margin-bottom:12px}
+.brand b{color:#172b4d}
+.brand small{color:#788397}
+.workspace-label{color:#8a94a6}
+.role-switch,.branch-select{background:#f7f8fb;border:1px solid #e4e8ef;color:#344054}
+.role-switch select,.branch-select select{color:#344054}
+.role-switch option,.branch-select option{color:#202938}
+.branch-select label{color:#8993a4}
+.sidebar nav button{color:#586579}
+.sidebar nav button.active{background:#fff0f3;color:#d7193f;font-weight:700;box-shadow:inset 3px 0 #e51b45}
+.sidebar nav button:hover{background:#fff5f6;color:#c9163a}
+.nav-count{background:#e51b45;color:#fff}
+.secure{border-top:1px solid #edf0f4;color:#586579}
+.secure small,.reset{color:#8a94a6}
+header{background:#fff;border-bottom:1px solid #e7eaf0}
+.content{max-width:1600px}
+.eyebrow{color:#1769aa}
+h1{color:#172b4d}
+.stat,.panel{border-color:#e7eaf0;box-shadow:0 2px 10px rgba(20,35,60,.025);border-radius:14px}
+.stat-icon{background:#edf5ff;color:#1769aa}
+.primary{background:#e51b45}
+.primary:hover{background:#c9163a}
+.text-btn{color:#1769aa}
+.status.blue{background:#edf5ff;color:#1769aa}
+.product-icon{background:#fff4d6;color:#a87900}
+.add-btn{color:#1769aa}
+.actions button,.save-price{background:#edf5ff;color:#1769aa;border-color:#d9e7f8}
+.moneyline{color:#657184}
+.moneyline b{color:#202938}
+.cart-box{background:#f8f9fc}
+.hamburger{color:#1769aa}
+.text-brand .brandmark{background:#e51b45}
+@media(max-width:700px){.sidebar{box-shadow:12px 0 30px rgba(20,35,60,.16)}}
