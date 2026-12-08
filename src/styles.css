@@ -10,3 +10,10 @@
 .partner-logos img[src$="textmart-logo.svg"]{width:105px;height:34px;max-width:105px;max-height:34px}
 .brand-arrow{font-size:18px;font-weight:800;color:#f3c928;flex-shrink:0}
 .brand-caption{display:block!important;text-align:center;color:#b7c6d8!important;font-size:9px!important;letter-spacing:1.2px;margin-top:6px}
+
+.single-brand{display:flex!important;align-items:center;justify-content:center;min-height:82px;padding:0 8px 28px!important;position:relative}
+.single-logo{display:block;object-fit:contain;max-width:100%;height:auto}
+.single-logo.sta-logo{width:112px;height:112px;max-height:112px}
+.single-logo.textmart-logo{width:210px;height:58px;max-height:58px}
+.single-brand .mobile-close{position:absolute;right:0;top:0}
+@media(max-width:700px){.single-brand{min-height:78px}.single-logo.sta-logo{width:100px;height:100px}.single-logo.textmart-logo{width:195px;height:54px}}
