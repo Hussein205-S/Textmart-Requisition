@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 100" role="img" aria-label="Textmart"><g font-family="Arial,Helvetica,sans-serif" font-weight="900"><text x="4" y="76" font-size="78" letter-spacing="-5" fill="#ed174c">TE</text></g><g fill="none" stroke-linecap="square" stroke-linejoin="miter"><path d="M132 13 L179 86" stroke="#ed174c" stroke-width="17"/><path d="M181 13 L135 86" stroke="#1474bd" stroke-width="17"/><path d="M132 13 L179 86" stroke="#ff315d" stroke-width="5"/><path d="M181 13 L135 86" stroke="#2995e6" stroke-width="5"/></g><text x="204" y="76" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="900" letter-spacing="-4" fill="#1474bd">mart</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-label="Textmart">
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="900">
+    <text x="8" y="112" font-size="116" letter-spacing="-8" fill="#ed174c">TE</text>
+    <text x="365" y="112" font-size="116" letter-spacing="-7" fill="#0879c9">mart</text>
+  </g>
+  <!-- Two-colour crossed X inspired by the shop sign -->
+  <g stroke-linejoin="round">
+    <path d="M205 12 L278 76 L315 140 L285 140 L251 91 L191 25 Z" fill="#ed174c"/>
+    <path d="M321 12 L251 77 L214 140 L244 140 L278 91 L337 25 Z" fill="#0879c9"/>
+    <path d="M205 12 L278 76 L315 140" fill="none" stroke="#ff496c" stroke-width="5"/>
+    <path d="M321 12 L251 77 L214 140" fill="none" stroke="#45a9ef" stroke-width="5"/>
+  </g>
+</svg>
